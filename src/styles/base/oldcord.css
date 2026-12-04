@@ -2745,6 +2745,12 @@ html .bar_3zSH5d {
   border-radius: 32px !important;
 }
 
+/* The voice badge extends 4px beyond the folder's 48px preview.
+   Its top edge is already aligned; only correct the horizontal overflow. */
+.folderGroup_RTMSuZ .upperBadge_hqZPsU {
+  translate: -4px 0;
+}
+
 .listItem_rwEpIL:has(.circleIcon_g8YUxD) {
   margin: 6px 0 0 !important;
   .circleIconButton_g8YUxD {
