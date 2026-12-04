@@ -1621,20 +1621,6 @@ html.visual-refresh {
     margin-bottom: -5px;
     margin-right: -5px;
   }
-  .upperBadge_hqZPsU {
-    background: var(--primary-700);
-    width: 24px;
-    height: 24px;
-    position: relative;
-    border-radius: 50%;
-    left: 28px;
-    & > .iconBadge_rwEpIL {
-      top: 4px;
-      left: 4px;
-      position: absolute;
-    }
-  }
-
   /* voice channel user count */
   .wrapper_QQRrAh {
     display: flex;
@@ -2721,7 +2707,6 @@ html .bar_3zSH5d {
   }
   .folderIcon_RTMSuZ {
     margin-top: 0px;
-    margin-left: -1px;
     & svg {
       width: 24px;
       height: 24px;
